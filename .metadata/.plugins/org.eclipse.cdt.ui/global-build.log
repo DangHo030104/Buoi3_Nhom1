@@ -1,0 +1,24 @@
+16:04:48 **** Incremental Build of configuration Debug for project LaptrinhthuvienAPIschoUART ****
+make -j16 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DNUCLEO_F401RE -DSTM32 -DSTM32F401RETx -DSTM32F4 -c -I../Inc -I"D:/HTN_IoT/ThiHK2/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers" -I"D:/HTN_IoT/ThiHK2/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/CMSIS/Include" -I"D:/HTN_IoT/ThiHK2/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/CMSIS/Source" -I"D:/HTN_IoT/ThiHK2/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/STM32F401RE_StdPeriph_Driver/inc" -I"D:/HTN_IoT/ThiHK2/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/STM32F401RE_StdPeriph_Driver/src" -I"D:/HTN_IoT/ThiHK2/SDK_1.0.3_NUCLEO-F401RE/shared/Utilities" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Src/main.o"
+arm-none-eabi-gcc -o "LaptrinhthuvienAPIschoUART.elf" @"objects.list"   -mcpu=cortex-m4 -T"D:\HTN_IoT\Buoi3_Nhom1\LaptrinhthuvienAPIschoUART\STM32F401RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="LaptrinhthuvienAPIschoUART.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: LaptrinhthuvienAPIschoUART.elf
+ 
+arm-none-eabi-size   LaptrinhthuvienAPIschoUART.elf 
+arm-none-eabi-objdump -h -S  LaptrinhthuvienAPIschoUART.elf  > "LaptrinhthuvienAPIschoUART.list"
+arm-none-eabi-objcopy  -O binary  LaptrinhthuvienAPIschoUART.elf  "LaptrinhthuvienAPIschoUART.bin"
+   text	   data	    bss	    dec	    hex	filename
+   4024	     44	   1572	   5640	   1608	LaptrinhthuvienAPIschoUART.elf
+Finished building: default.size.stdout
+ 
+Finished building: LaptrinhthuvienAPIschoUART.bin
+ 
+Finished building: LaptrinhthuvienAPIschoUART.list
+ 
+16:33:01 **** Incremental Build of configuration Debug for project LaptrinhthuvienAPIschoUART ****
+make -j16 all 
+arm-none-eabi-size   LaptrinhthuvienAPIschoUART.elf 
+   text	   data	    bss	    dec	    hex	filename
+   4024	     44	   1572	   5640	   1608	LaptrinhthuvienAPIschoUART.elf
+Finished building: default.size.stdout
+ 

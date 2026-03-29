@@ -1,0 +1,10 @@
+16:33:01 **** Incremental Build of configuration Debug for project LaptrinhthuvienAPIschoUART ****
+make -j16 all 
+arm-none-eabi-size   LaptrinhthuvienAPIschoUART.elf 
+   text	   data	    bss	    dec	    hex	filename
+   4024	     44	   1572	   5640	   1608	LaptrinhthuvienAPIschoUART.elf
+Finished building: default.size.stdout
+ 
+
+16:33:01 Build Finished. 0 errors, 0 warnings. (took 345ms)
+
